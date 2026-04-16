@@ -9,3 +9,4 @@ import org.springframework.boot.test.context.SpringBootTest;
 @TestMethodOrder(OrderAnnotation.class)
 class UserServiceImplTest {}
 
+
